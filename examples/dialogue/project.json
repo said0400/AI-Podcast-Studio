@@ -95,6 +95,32 @@
       "transition": "cut"
     },
     {
+      "time": 1.0,
+      "character": "char_1",
+      "motion": "wave",
+      "duration": 2.2
+    },
+    {
+      "time": 5.6,
+      "character": "char_2",
+      "motion": "think",
+      "duration": 2.0,
+      "arm": "left"
+    },
+    {
+      "time": 9.5,
+      "character": "char_3",
+      "motion": "point",
+      "duration": 2.0
+    },
+    {
+      "time": 20.4,
+      "character": "char_2",
+      "motion": "explain",
+      "duration": 2.4,
+      "arm": "both"
+    },
+    {
       "time": 16.0,
       "character": "char_3",
       "expression": "sad"
@@ -113,4 +139,3 @@
     }
   ]
 }
-
