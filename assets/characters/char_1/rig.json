@@ -1,0 +1,22 @@
+{
+  "pivots": {
+    "head": [
+      536.1,
+      316.0
+    ],
+    "hair": [
+      536.1,
+      169.9
+    ]
+  },
+  "canvas": [
+    1024,
+    768
+  ],
+  "views": {
+    "left_quarter": -0.5,
+    "right_quarter": 0.5,
+    "left_profile": -1.0,
+    "right_profile": 1.0
+  }
+}
